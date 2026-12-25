@@ -1,0 +1,54 @@
+# Local configuration: templates only are tracked
+config/project.json
+config/user.project.json
+.env
+.env.*
+!.env.example
+*_api_key.txt
+*api-key*.txt
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.pypirc
+
+# Runtime data, logs and databases
+apps/backend/var/
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.pyright/
+.mypy_cache/
+*.egg-info/
+
+# Node / build outputs
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+# IDE, OS and local helpers
+.idea/
+.vscode/
+.codex/
+.DS_Store
+Thumbs.db
+*.bak
+*.backup
+*.zip
